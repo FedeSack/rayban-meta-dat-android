@@ -153,3 +153,7 @@ El scheme de callback es `raybanmetadat`. Meta AI vuelve a la app por ese scheme
 - [Términos](https://wearables.developer.meta.com/terms)
 
 Al usar DAT aceptás los Meta Wearables Developer Terms.
+
+## Licencia
+
+MIT License. Ver [LICENSE](LICENSE).
